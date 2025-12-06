@@ -43,3 +43,8 @@ class PlayGame:
                         return True
 
         return False
+
+    def draw(self):
+        if "-" not in self.grid:
+            return True
+        return False
