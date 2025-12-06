@@ -33,5 +33,10 @@ while True:
         board.display()
         break
 
+    if board.draw():
+        print("It's a draw!")
+        board.display()
+        break
+
     # Switch turns
     turn = 1 - turn
